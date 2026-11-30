@@ -209,9 +209,9 @@
     "source": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
     "status": "À vérifier auprès de l'organisateur",
     "dataQuality": "needs_official_page",
-    "lastDeepResearch": "2026-11-28T07:44:02.273269+00:00",
+    "lastDeepResearch": "2026-11-30T19:36:33.650340+00:00",
     "officialCandidates": [],
-    "lastCandidateSearch": "2026-11-28T07:44:02.273269+00:00",
+    "lastCandidateSearch": "2026-11-30T19:36:33.650340+00:00",
     "firstSourceUrl": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
     "firstSourceType": "discovery",
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré"
@@ -1263,14 +1263,14 @@
     "discoveryUrl": "https://chessmates.live/fr/tournois-echecs",
     "dataQuality": "organizer_only",
     "organizerUrl": "https://www.swisschesstour.com/",
-    "lastCandidateSearch": "2026-11-28T01:47:39.609390+00:00",
+    "lastCandidateSearch": "2026-11-30T19:36:33.650340+00:00",
     "officialCandidates": [],
     "firstSourceUrl": "https://chessmates.live/fr/tournois-echecs",
     "firstSourceType": "discovery",
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
     "addressSource": "https://chessmates.live/fr/tournois-echecs",
     "addressSourceLocation": "Annonce du tournoi ; passage exact non repéré",
-    "lastDeepResearch": "2026-11-28T01:47:39.609390+00:00"
+    "lastDeepResearch": "2026-11-30T19:36:33.650340+00:00"
   },
   {
     "id": "calendar-2027-2027-05-02-therwil-youth-team-tournament",
@@ -1292,12 +1292,12 @@
     "status": "Répertorié ; page officielle de l'édition et informations pratiques à rechercher",
     "discoveryUrl": "https://chessmates.live/fr/tournois-echecs",
     "dataQuality": "needs_official_page",
-    "lastCandidateSearch": "2026-11-28T01:47:39.609390+00:00",
+    "lastCandidateSearch": "2026-11-30T19:36:33.650340+00:00",
     "officialCandidates": [],
     "firstSourceUrl": "https://chessmates.live/fr/tournois-echecs",
     "firstSourceType": "discovery",
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
-    "lastDeepResearch": "2026-11-28T01:47:39.609390+00:00"
+    "lastDeepResearch": "2026-11-30T19:36:33.650340+00:00"
   },
   {
     "id": "calendar-2027-2027-05-06-bundesturnier-2027",
@@ -1324,9 +1324,9 @@
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
     "addressSource": "https://chessmates.live/fr/tournois-echecs",
     "addressSourceLocation": "Annonce du tournoi ; passage exact non repéré",
-    "lastCandidateSearch": "2026-11-28T07:44:02.273269+00:00",
+    "lastCandidateSearch": "2026-11-30T19:36:33.650340+00:00",
     "officialCandidates": [],
-    "lastDeepResearch": "2026-11-28T07:44:02.273269+00:00"
+    "lastDeepResearch": "2026-11-30T19:36:33.650340+00:00"
   },
   {
     "id": "calendar-2027-2027-06-05-san-bernardino-2days-open",
@@ -1354,9 +1354,9 @@
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
     "addressSource": "https://chessmates.live/fr/tournois-echecs",
     "addressSourceLocation": "Annonce du tournoi ; passage exact non repéré",
-    "lastCandidateSearch": "2026-11-28T07:44:02.273269+00:00",
+    "lastCandidateSearch": "2026-11-30T19:36:33.650340+00:00",
     "officialCandidates": [],
-    "lastDeepResearch": "2026-11-28T07:44:02.273269+00:00"
+    "lastDeepResearch": "2026-11-30T19:36:33.650340+00:00"
   },
   {
     "id": "calendar-2027-2027-06-14-sss-laax-2027",
@@ -1383,9 +1383,9 @@
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
     "addressSource": "https://chessmates.live/fr/tournois-echecs",
     "addressSourceLocation": "Annonce du tournoi ; passage exact non repéré",
-    "lastCandidateSearch": "2026-11-28T07:44:02.273269+00:00",
+    "lastCandidateSearch": "2026-11-30T19:36:33.650340+00:00",
     "officialCandidates": [],
-    "lastDeepResearch": "2026-11-28T07:44:02.273269+00:00"
+    "lastDeepResearch": "2026-11-30T19:36:33.650340+00:00"
   },
   {
     "id": "calendar-2027-2027-06-18-lenzerheide-amateur-2027",
@@ -1413,9 +1413,9 @@
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
     "addressSource": "https://chessmates.live/fr/tournois-echecs",
     "addressSourceLocation": "Annonce du tournoi ; passage exact non repéré",
-    "lastCandidateSearch": "2026-11-28T07:44:02.273269+00:00",
+    "lastCandidateSearch": "2026-11-30T19:36:33.650340+00:00",
     "officialCandidates": [],
-    "lastDeepResearch": "2026-11-28T07:44:02.273269+00:00"
+    "lastDeepResearch": "2026-11-30T19:36:33.650340+00:00"
   },
   {
     "id": "calendar-2027-2027-07-02-andeer-spa-open",
@@ -1443,9 +1443,9 @@
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
     "addressSource": "https://chessmates.live/fr/tournois-echecs",
     "addressSourceLocation": "Annonce du tournoi ; passage exact non repéré",
-    "lastCandidateSearch": "2026-11-28T07:44:02.273269+00:00",
+    "lastCandidateSearch": "2026-11-30T19:36:33.650340+00:00",
     "officialCandidates": [],
-    "lastDeepResearch": "2026-11-28T07:44:02.273269+00:00"
+    "lastDeepResearch": "2026-11-30T19:36:33.650340+00:00"
   },
   {
     "id": "calendar-2027-2027-07-10-championnats-suisses-individuels-2027",
