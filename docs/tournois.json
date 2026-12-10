@@ -1,30 +1,5 @@
 [
   {
-    "id": "ssb-junior-2026-12-09-basel-schachstadt-im-kleinen-wassermann-kinde",
-    "title": "Basel: SchachStadt im Kleinen Wassermann Kinderturnier Nr. 2",
-    "date": "2026-12-09",
-    "endDate": "2026-12-09",
-    "city": "Basel",
-    "category": "Junior",
-    "tempo": "",
-    "lat": null,
-    "lon": null,
-    "adultPrice": null,
-    "juniorPrice": null,
-    "registrationUrl": null,
-    "url": null,
-    "discoveryUrl": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
-    "source": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
-    "status": "À vérifier auprès de l'organisateur",
-    "dataQuality": "needs_official_page",
-    "lastDeepResearch": "2026-12-06T20:46:57.925348+00:00",
-    "officialCandidates": [],
-    "lastCandidateSearch": "2026-12-06T20:46:57.925348+00:00",
-    "firstSourceUrl": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
-    "firstSourceType": "discovery",
-    "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré"
-  },
-  {
     "id": "ssb-junior-2026-12-20-tournoi-d-echecs-de-noel-2027",
     "title": "TOURNOI D ECHECS DE NOEL 2027",
     "date": "2026-12-20",
@@ -42,9 +17,9 @@
     "source": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
     "status": "À vérifier auprès de l'organisateur",
     "dataQuality": "needs_official_page",
-    "lastDeepResearch": "2026-12-06T08:00:15.815402+00:00",
+    "lastDeepResearch": "2026-12-10T03:27:02.399462+00:00",
     "officialCandidates": [],
-    "lastCandidateSearch": "2026-12-06T08:00:15.815402+00:00",
+    "lastCandidateSearch": "2026-12-10T03:27:02.399462+00:00",
     "firstSourceUrl": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
     "firstSourceType": "discovery",
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré"
@@ -830,6 +805,31 @@
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré"
   },
   {
+    "id": "ssb-junior-2027-03-21-4-qualiturnier-2027-in-basel",
+    "title": "4. Qualiturnier 2027 in Basel",
+    "date": "2027-03-21",
+    "endDate": "2027-03-21",
+    "city": "",
+    "category": "Junior",
+    "tempo": "",
+    "lat": null,
+    "lon": null,
+    "adultPrice": null,
+    "juniorPrice": null,
+    "registrationUrl": null,
+    "url": null,
+    "discoveryUrl": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
+    "source": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
+    "status": "À vérifier auprès de l'organisateur",
+    "dataQuality": "needs_official_page",
+    "lastDeepResearch": "2026-12-10T03:27:02.399462+00:00",
+    "officialCandidates": [],
+    "lastCandidateSearch": "2026-12-10T03:27:02.399462+00:00",
+    "firstSourceUrl": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
+    "firstSourceType": "discovery",
+    "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré"
+  },
+  {
     "id": "calendar-2027-2027-03-24-swiss-young-masters-2027",
     "title": "Swiss Young Masters 2027",
     "date": "2027-03-24",
@@ -1162,9 +1162,9 @@
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
     "addressSource": "https://chessmates.live/fr/tournois-echecs",
     "addressSourceLocation": "Annonce du tournoi ; passage exact non repéré",
-    "lastCandidateSearch": "2026-12-06T00:23:49.444962+00:00",
+    "lastCandidateSearch": "2026-12-10T03:27:02.399462+00:00",
     "officialCandidates": [],
-    "lastDeepResearch": "2026-12-06T00:23:49.444962+00:00"
+    "lastDeepResearch": "2026-12-10T03:27:02.399462+00:00"
   },
   {
     "id": "calendar-2027-2027-06-18-lenzerheide-amateur-2027",
@@ -1192,9 +1192,9 @@
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
     "addressSource": "https://chessmates.live/fr/tournois-echecs",
     "addressSourceLocation": "Annonce du tournoi ; passage exact non repéré",
-    "lastCandidateSearch": "2026-12-06T00:23:49.444962+00:00",
+    "lastCandidateSearch": "2026-12-10T03:27:02.399462+00:00",
     "officialCandidates": [],
-    "lastDeepResearch": "2026-12-06T00:23:49.444962+00:00"
+    "lastDeepResearch": "2026-12-10T03:27:02.399462+00:00"
   },
   {
     "id": "calendar-2027-2027-07-02-andeer-spa-open",
@@ -1222,9 +1222,9 @@
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
     "addressSource": "https://chessmates.live/fr/tournois-echecs",
     "addressSourceLocation": "Annonce du tournoi ; passage exact non repéré",
-    "lastCandidateSearch": "2026-12-06T00:23:49.444962+00:00",
+    "lastCandidateSearch": "2026-12-10T03:27:02.399462+00:00",
     "officialCandidates": [],
-    "lastDeepResearch": "2026-12-06T00:23:49.444962+00:00"
+    "lastDeepResearch": "2026-12-10T03:27:02.399462+00:00"
   },
   {
     "id": "calendar-2027-2027-07-10-championnats-suisses-individuels-2027",
@@ -1245,11 +1245,11 @@
     "source": "https://swisschess.ch/fr/news/die-sem-2027-findet-erneut-in-disentis-statt",
     "status": "Dates et lieu confirmés par Swiss Chess; règlement, inscription et adresse postale encore à publier",
     "dataQuality": "official_page",
-    "lastAddressScan": "2026-12-06T08:00:17.170623+00:00",
+    "lastAddressScan": "2026-12-10T03:27:05.778433+00:00",
     "firstSourceUrl": "https://swisschess.ch/fr/news/die-sem-2027-findet-erneut-in-disentis-statt",
     "firstSourceType": "organizer",
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
-    "lastDeepResearch": "2026-12-06T08:00:15.815402+00:00"
+    "lastDeepResearch": "2026-12-10T03:27:02.399462+00:00"
   },
   {
     "id": "calendar-2027-2027-07-10-festival-international-d-echecs-de-bienne-202",
@@ -1271,11 +1271,11 @@
     "status": "Dates 10–23 juillet confirmées par l'organisateur; détails 2027 non publiés",
     "discoveryUrl": "https://chessmates.live/fr/tournois-echecs",
     "dataQuality": "official_page",
-    "lastAddressScan": "2026-12-06T08:00:17.997120+00:00",
+    "lastAddressScan": "2026-12-10T03:27:06.431920+00:00",
     "firstSourceUrl": "https://chessmates.live/fr/tournois-echecs",
     "firstSourceType": "discovery",
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
-    "lastDeepResearch": "2026-12-06T08:00:15.815402+00:00"
+    "lastDeepResearch": "2026-12-10T03:27:02.399462+00:00"
   },
   {
     "id": "calendar-2027-2027-08-02-sss-adelboden-2027",
@@ -1302,9 +1302,9 @@
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
     "addressSource": "https://chessmates.live/fr/tournois-echecs",
     "addressSourceLocation": "Annonce du tournoi ; passage exact non repéré",
-    "lastCandidateSearch": "2026-12-06T08:00:15.815402+00:00",
+    "lastCandidateSearch": "2026-12-10T03:27:02.399462+00:00",
     "officialCandidates": [],
-    "lastDeepResearch": "2026-12-06T08:00:15.815402+00:00"
+    "lastDeepResearch": "2026-12-10T03:27:02.399462+00:00"
   },
   {
     "id": "calendar-2027-2027-09-06-sss-pontresina-2027",
