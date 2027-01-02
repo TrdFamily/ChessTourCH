@@ -1,32 +1,5 @@
 [
   {
-    "id": "calendar-2027-2027-01-01-29-hotel-meielisalp-open",
-    "title": "29. Hotel Meielisalp Open",
-    "date": "2027-01-01",
-    "endDate": "2027-01-03",
-    "city": "Leissigen",
-    "category": "Adultes",
-    "venue": null,
-    "address": null,
-    "addressVerified": false,
-    "time": null,
-    "adultPrice": null,
-    "juniorPrice": null,
-    "registrationDeadline": null,
-    "registrationUrl": null,
-    "url": null,
-    "source": "https://chessmates.live/fr/tournois-echecs",
-    "status": "Répertorié ; page officielle de l'édition et informations pratiques à rechercher",
-    "discoveryUrl": "https://chessmates.live/fr/tournois-echecs",
-    "dataQuality": "needs_official_page",
-    "lastCandidateSearch": "2026-12-31T06:59:55.306342+00:00",
-    "officialCandidates": [],
-    "firstSourceUrl": "https://chessmates.live/fr/tournois-echecs",
-    "firstSourceType": "discovery",
-    "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
-    "lastDeepResearch": "2026-12-31T06:59:55.306342+00:00"
-  },
-  {
     "id": "calendar-2027-2027-01-06-open-international-d-echecs-de-neuchatel-u200",
     "title": "Open International d'échecs de Neuchâtel U2000",
     "date": "2027-01-06",
@@ -127,14 +100,14 @@
     "status": "Répertorié ; page officielle de l'édition et informations pratiques à rechercher",
     "discoveryUrl": "https://chessmates.live/fr/tournois-echecs",
     "dataQuality": "needs_official_page",
-    "lastCandidateSearch": "2026-12-30T23:20:39.860394+00:00",
+    "lastCandidateSearch": "2027-01-02T06:54:37.583838+00:00",
     "officialCandidates": [],
     "firstSourceUrl": "https://chessmates.live/fr/tournois-echecs",
     "firstSourceType": "discovery",
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
     "addressSource": "https://chessmates.live/fr/tournois-echecs",
     "addressSourceLocation": "Annonce du tournoi ; passage exact non repéré",
-    "lastDeepResearch": "2026-12-30T23:20:39.860394+00:00"
+    "lastDeepResearch": "2027-01-02T06:54:37.583838+00:00"
   },
   {
     "id": "calendar-2027-2027-01-15-3-qualiturnier-2027",
@@ -339,12 +312,12 @@
     "status": "Répertorié ; page officielle de l'édition et informations pratiques à rechercher",
     "discoveryUrl": "https://chessmates.live/fr/tournois-echecs",
     "dataQuality": "needs_official_page",
-    "lastCandidateSearch": "2026-12-30T06:57:36.238669+00:00",
+    "lastCandidateSearch": "2027-01-02T06:54:37.583838+00:00",
     "officialCandidates": [],
     "firstSourceUrl": "https://chessmates.live/fr/tournois-echecs",
     "firstSourceType": "discovery",
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
-    "lastDeepResearch": "2026-12-30T06:57:36.238669+00:00"
+    "lastDeepResearch": "2027-01-02T06:54:37.583838+00:00"
   },
   {
     "id": "calendar-2027-2027-01-30-tournoi-nyon",
@@ -366,12 +339,12 @@
     "status": "Répertorié ; page officielle de l'édition et informations pratiques à rechercher",
     "discoveryUrl": "https://chessmates.live/fr/tournois-echecs",
     "dataQuality": "needs_official_page",
-    "lastCandidateSearch": "2026-12-30T06:57:36.238669+00:00",
+    "lastCandidateSearch": "2027-01-02T06:54:37.583838+00:00",
     "officialCandidates": [],
     "firstSourceUrl": "https://chessmates.live/fr/tournois-echecs",
     "firstSourceType": "discovery",
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
-    "lastDeepResearch": "2026-12-30T06:57:36.238669+00:00"
+    "lastDeepResearch": "2027-01-02T06:54:37.583838+00:00"
   },
   {
     "id": "ssb-junior-2027-01-30-tournoi-nyon",
@@ -391,9 +364,9 @@
     "source": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
     "status": "À vérifier auprès de l'organisateur",
     "dataQuality": "needs_official_page",
-    "lastDeepResearch": "2026-12-30T06:57:36.238669+00:00",
+    "lastDeepResearch": "2027-01-02T06:54:37.583838+00:00",
     "officialCandidates": [],
-    "lastCandidateSearch": "2026-12-30T06:57:36.238669+00:00",
+    "lastCandidateSearch": "2027-01-02T06:54:37.583838+00:00",
     "firstSourceUrl": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
     "firstSourceType": "discovery",
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré"
@@ -443,12 +416,12 @@
     "status": "Répertorié ; page officielle de l'édition et informations pratiques à rechercher",
     "discoveryUrl": "https://chessmates.live/fr/tournois-echecs",
     "dataQuality": "needs_official_page",
-    "lastCandidateSearch": "2026-12-30T06:57:36.238669+00:00",
+    "lastCandidateSearch": "2027-01-02T06:54:37.583838+00:00",
     "officialCandidates": [],
     "firstSourceUrl": "https://chessmates.live/fr/tournois-echecs",
     "firstSourceType": "discovery",
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
-    "lastDeepResearch": "2026-12-30T06:57:36.238669+00:00"
+    "lastDeepResearch": "2027-01-02T06:54:37.583838+00:00"
   },
   {
     "id": "calendar-2027-2027-02-08-sss-zurich-2-2027",
@@ -552,9 +525,9 @@
     "source": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
     "status": "À vérifier auprès de l'organisateur",
     "dataQuality": "needs_official_page",
-    "lastDeepResearch": "2026-12-30T06:57:36.238669+00:00",
+    "lastDeepResearch": "2027-01-02T06:54:37.583838+00:00",
     "officialCandidates": [],
-    "lastCandidateSearch": "2026-12-30T06:57:36.238669+00:00",
+    "lastCandidateSearch": "2027-01-02T06:54:37.583838+00:00",
     "firstSourceUrl": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
     "firstSourceType": "discovery",
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré"
@@ -714,9 +687,9 @@
     "source": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
     "status": "À vérifier auprès de l'organisateur",
     "dataQuality": "needs_official_page",
-    "lastDeepResearch": "2026-12-30T06:57:36.238669+00:00",
+    "lastDeepResearch": "2027-01-02T06:54:37.583838+00:00",
     "officialCandidates": [],
-    "lastCandidateSearch": "2026-12-30T06:57:36.238669+00:00",
+    "lastCandidateSearch": "2027-01-02T06:54:37.583838+00:00",
     "firstSourceUrl": "https://swisschess.ch/fr/jugend/turniere/uebersicht-turniere",
     "firstSourceType": "discovery",
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré"
@@ -1308,9 +1281,9 @@
     "sourceLocation": "Annonce ou entrée du calendrier ; passage exact non repéré",
     "addressSource": "https://chessmates.live/fr/tournois-echecs",
     "addressSourceLocation": "Annonce du tournoi ; passage exact non repéré",
-    "lastCandidateSearch": "2026-12-30T06:57:36.238669+00:00",
+    "lastCandidateSearch": "2027-01-02T06:54:37.583838+00:00",
     "officialCandidates": [],
-    "lastDeepResearch": "2026-12-30T06:57:36.238669+00:00"
+    "lastDeepResearch": "2027-01-02T06:54:37.583838+00:00"
   },
   {
     "id": "calendar-2027-2027-12-26-51-zurcher-weihnachtsopen",
